@@ -1,0 +1,24 @@
+Severity DEFINITIONS ::=
+BEGIN
+
+SeverityEnum ::= ENUMERATED {
+	unspecified (0),
+	trace (1),
+	debug (5),
+	info (9),
+	warn (13),
+	error (17),
+	fatal (21)
+}
+
+SeverityChoice ::= CHOICE {
+	unspecified [0] IMPLICIT NULL,
+	trace [1] IMPLICIT NULL,
+	debug [2] IMPLICIT NULL,
+	info [3] IMPLICIT NULL,
+	warn [4] IMPLICIT NULL,
+	error [5] IMPLICIT NULL,
+	fatal [6] IMPLICIT NULL
+}
+
+END
